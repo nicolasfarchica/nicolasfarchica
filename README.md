@@ -1,25 +1,38 @@
+<div align="center">
+
 # ❯ Nicolás Farchica
 
 **Especialista Claude** · Agentes · MCPs · Automatizaciones
 
-> Construyo sistemas con Claude Code — arquitecturas multi-agente, integraciones MCP y automatizaciones de negocio que corren en producción.
+*Construyo sistemas con Claude Code que corren en producción — no demos, no teoría.*
 
-Referente en Claude Code en habla hispana. Co-fundador de [Nexo Team](https://nexoteam.dev).
+[![Web](https://img.shields.io/badge/nicolasfarchica.com-D97757?style=flat)](https://nicolasfarchica.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nicolas-farchica)
+
+</div>
 
 ---
 
 ## Lo que construyo
 
-- **Ecosistema de agentes** — sistemas multi-agente coordinados con Claude Code, organizados por área de negocio con handoffs y comunicación inter-agente
-- **Integraciones MCP** — GHL, GSC, GA4, Meta, GitHub, n8n, Vercel, Playwright y más
-- **Skills personalizadas** — encapsulo conocimiento de negocio en skills reutilizables para Claude Code
-- **Automatizaciones end-to-end** — CRM, content pipeline, analytics, deploy — todo orquestado desde Claude Code
+Ecosistemas completos con Claude Code: sistemas multi-agente organizados por área de negocio, integraciones MCP con herramientas reales, skills personalizadas que encapsulan conocimiento, y automatizaciones end-to-end.
+
+Todo en producción. Nada armado para la galería.
+
+---
+
+## Currently building
+
+- 🤖 **Sistema multi-agente** — 20+ agentes coordinados en 8 áreas de negocio con handoffs y comunicación inter-agente
+- 🔌 **MCP integrations** — GHL · GSC · GA4 · Meta · GitHub · n8n · Vercel · Playwright
+- 📦 **Skills library** — más de 100 skills personalizadas para Claude Code
+- 🏗️ **[Nexo Team](https://nexoteam.dev)** — agencia IA co-fundada, implementando Claude Code para empresas
 
 ---
 
 ## Stack
 
-**IA & Agentes**
+**IA & Automatización**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
@@ -38,11 +51,8 @@ Referente en Claude Code en habla hispana. Co-fundador de [Nexo Team](https://ne
 
 ---
 
-## Conectemos
+<div align="center">
 
-[![Web](https://img.shields.io/badge/nicolasfarchica.com-D97757?style=flat)](https://nicolasfarchica.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/nicolas-farchica)
+<img src="https://github-readme-stats.vercel.app/api?username=nicolasfarchica&show_icons=true&hide_border=true&title_color=D97757&icon_color=D97757&text_color=141413&bg_color=FAF9F5&hide=stars" alt="GitHub Stats" />
 
----
-
-<img src="https://github-readme-stats.vercel.app/api?username=nicolasfarchica&show_icons=true&hide_border=true&title_color=D97757&icon_color=D97757&text_color=141413&bg_color=FAF9F5" alt="GitHub Stats" />
+</div>
